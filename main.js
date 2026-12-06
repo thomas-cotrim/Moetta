@@ -14,6 +14,7 @@
 
   // raiz do site (onde está o main.js), para as imagens funcionarem em /en/ e /es/
   const base = new URL(".", document.querySelector('script[src*="main.js"]').src).href;
+  const IMG_V = "?v=2";   // aumente quando as capturas mudarem, junto com o ?v= das imagens no HTML
 
   // navegação: filete ao rolar e menu móvel
   const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 8);
@@ -101,13 +102,13 @@
   const title = document.querySelector(".js-stage-title");
   const cap = document.querySelector(".js-stage-cap");
   tabs.forEach(tab => {
-    new Image().src = `${base}assets/img/${tab.dataset.img}.webp`;   // pré-carrega
+    new Image().src = `${base}assets/img/${tab.dataset.img}.webp${IMG_V}`;   // pré-carrega
     tab.addEventListener("click", () => {
       if (tab.getAttribute("aria-selected") === "true") return;
       tabs.forEach(t => t.setAttribute("aria-selected", String(t === tab)));
       img.classList.add("is-swapping");
       setTimeout(() => {
-        img.src = `${base}assets/img/${tab.dataset.img}.webp`;
+        img.src = `${base}assets/img/${tab.dataset.img}.webp${IMG_V}`;
         img.alt = `${T.tela}: ${tab.textContent.trim()}`;
         title.textContent = tab.textContent.trim();
         cap.textContent = tab.dataset.cap;
