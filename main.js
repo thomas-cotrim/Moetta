@@ -14,7 +14,7 @@
 
   // raiz do site (onde está o main.js), para as imagens funcionarem em /en/ e /es/
   const base = new URL(".", document.querySelector('script[src*="main.js"]').src).href;
-  const IMG_V = "?v=2";   // aumente quando as capturas mudarem, junto com o ?v= das imagens no HTML
+  const IMG_V = "?v=3";   // aumente quando as capturas mudarem, junto com o ?v= das imagens no HTML
 
   // navegação: filete ao rolar e menu móvel
   const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 8);
