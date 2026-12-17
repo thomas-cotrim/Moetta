@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#F7F6F2">
   <meta property="og:title" content="Moettá — Macroeconomics and financial markets">
   <meta property="og:description" content="A quantitative lab for macroeconomic research and financial market analysis. A project by Thomas Cotrim.">
-  <meta property="og:image" content="../assets/img/previsao.webp?v=2">
+  <meta property="og:image" content="../assets/img/previsao.webp?v=5">
   <link rel="alternate" hreflang="pt-BR" href="https://thomasct123.github.io/Moetta/">
   <link rel="alternate" hreflang="en" href="https://thomasct123.github.io/Moetta/en/">
   <link rel="alternate" hreflang="es" href="https://thomasct123.github.io/Moetta/es/">
@@ -70,8 +70,8 @@
     <div class="lead__col">
       <article class="story">
         <p class="meta"><span class="tag">Expectations</span><span>Focus survey</span></p>
-        <button class="story__img" data-lightbox data-src="../assets/img/expectativas.webp?v=2" aria-label="Enlarge the inflation expectations screen">
-          <img src="../assets/img/c-expectativas.webp?v=2" alt="Focus survey expectations for IPCA inflation, plotted in the year they refer to, through 2030" width="1330" height="572">
+        <button class="story__img" data-lightbox data-src="../assets/img/expectativas.webp?v=5" aria-label="Enlarge the inflation expectations screen">
+          <img src="../assets/img/c-expectativas.webp?v=5" alt="Focus survey expectations for IPCA inflation, plotted in the year they refer to, through 2030" width="1095" height="630">
         </button>
         <h3>Inflation expectations plotted at their target date</h3>
         <p>Each Focus forecast is drawn in its target year, tagged with the date it was made: the basis for studying credibility and expectation errors.</p>
@@ -85,8 +85,8 @@
 
     <div class="lead__col lead__col--main">
       <p class="meta"><span class="tag">Moettá</span><span>A project by Thomas Cotrim, FEA-USP</span></p>
-      <button class="feature-shot" data-lightbox data-src="../assets/img/previsao.webp?v=2" aria-label="Enlarge the forecasting screen">
-        <img src="../assets/img/previsao.webp?v=2" alt="Moettá forecasting screen: monthly IPCA forecast with a 95% interval and out-of-sample evaluation" width="1900" height="1055" fetchpriority="high">
+      <button class="feature-shot" data-lightbox data-src="../assets/img/previsao.webp?v=5" aria-label="Enlarge the forecasting screen">
+        <img src="../assets/img/previsao.webp?v=5" alt="Moettá forecasting screen: monthly IPCA forecast with a 95% interval and out-of-sample evaluation" width="1900" height="1055" fetchpriority="high">
       </button>
       <h1>A quantitative lab for macroeconomics and financial markets.</h1>
       <p class="lede">Moettá brings the whole path of a time-series analysis, whether an academic study or a market reading, into a single verifiable, re-runnable chain: official data from the Central Bank of Brazil, IBGE and B3, cleaning, diagnostics, estimation and out-of-sample forecast evaluation. An independent project, built during an undergraduate degree in Economics.</p>
@@ -99,8 +99,8 @@
     <div class="lead__col">
       <article class="story">
         <p class="meta"><span class="tag">Monetary policy</span><span>1996–2026</span></p>
-        <button class="story__img" data-lightbox data-src="../assets/img/series.webp?v=2" aria-label="Enlarge the Selic and inflation screen">
-          <img src="../assets/img/c-series.webp?v=2" alt="Selic target and 12-month market-price inflation, 1996 to 2026" width="1330" height="792">
+        <button class="story__img" data-lightbox data-src="../assets/img/series.webp?v=5" aria-label="Enlarge the Selic and inflation screen">
+          <img src="../assets/img/c-series.webp?v=5" alt="Selic target and 12-month market-price inflation, 1996 to 2026" width="1110" height="855">
         </button>
         <h3 class="h3--lg">Interest rates and inflation since the Real Plan</h3>
       </article>
@@ -139,14 +139,14 @@
     <article>
       <span class="num">01</span>
       <h3>Monetary policy transmission</h3>
-      <p>How the Selic rate reaches inflation, credit and activity. VAR, VECM and local projections on interest rates, the DI curve and expectations.</p>
-      <p class="research__tools">VAR · VECM · local projections · Granger</p>
+      <p>How the Selic rate reaches inflation, credit and activity. Classical, Bayesian and structural VAR, VECM and local projections on interest rates, the DI curve and expectations.</p>
+      <p class="research__tools">VAR · SVAR · VECM · local projections · Granger</p>
     </article>
     <article>
       <span class="num">02</span>
       <h3>Financial markets</h3>
-      <p>DI curve, FX, Ibovespa, commodities and crypto assets: how they respond to monetary policy and inflation surprises, and when technicals and fundamentals converge.</p>
-      <p class="research__tools">DI curve · technical analysis · Probit/Logit · VAR</p>
+      <p>DI curve, FX, Ibovespa, commodities and crypto assets: how they respond to monetary policy and inflation surprises, when technicals and fundamentals converge, and how long volatility lasts after a shock.</p>
+      <p class="research__tools">DI curve · GARCH · technical analysis · Probit/Logit</p>
     </article>
     <article>
       <span class="num">03</span>
@@ -228,17 +228,22 @@
       <button role="tab" aria-selected="true" data-img="regressao" data-cap="Regression with HC3 or HAC (Newey-West) errors, VIF, Ljung-Box, Jarque-Bera, Breusch-Pagan and Durbin-Watson, in a single panel.">Regression</button>
       <button role="tab" aria-selected="false" data-img="leitura" data-cap="The same regression, read in plain prose: what each coefficient says, with what confidence, and what the sample does not allow you to claim.">Plain-language reading</button>
       <button role="tab" aria-selected="false" data-img="previsao" data-cap="SARIMA forecast with interval, test window and out-of-sample metrics: RMSE, MAE, Theil's U and coverage.">Forecasting</button>
-      <button role="tab" aria-selected="false" data-img="modelo-proprio" data-cap="Write your model with formulas — lag(), diff(), log(), interactions — and evaluate it one step ahead against the random walk.">Custom model</button>
+      <button role="tab" aria-selected="false" data-img="modelo-proprio" data-cap="Write the equation as on paper, in LaTeX with the app's functions: the app shows how it reads each term and estimates by OLS with HAC errors, ARDL or Markov regimes.">Custom model</button>
+      <button role="tab" aria-selected="false" data-img="modelo-python" data-cap="A Python editor with the library in dados and statsmodels at hand: tables and charts go to the output tabs, and errors come back explained.">Python</button>
       <button role="tab" aria-selected="false" data-img="regimes" data-cap="Markov regime switching: the series with its dominant regime and the smoothed probabilities of each state.">Markov regimes</button>
+      <button role="tab" aria-selected="false" data-img="volatilidade" data-cap="GARCH, GJR-GARCH and EGARCH: the series with a two-conditional-deviation band, the estimated volatility and its forecast.">Volatility</button>
+      <button role="tab" aria-selected="false" data-img="var-estrutural" data-cap="Bayesian VAR with a Minnesota prior and shocks identified by sign restrictions: impulse responses with a 16–84% band.">Structural VAR</button>
       <button role="tab" aria-selected="false" data-img="series" data-cap="Time series with a secondary axis, separate panels, box zoom and a value cursor.">Series</button>
       <button role="tab" aria-selected="false" data-img="analise-tecnica" data-cap="Monthly candles, moving averages, Bollinger, MACD, RSI, ATR and ADX, with a technical reading of the latest observation.">Technical analysis</button>
       <button role="tab" aria-selected="false" data-img="componentes" data-cap="Principal components with explained variance, loadings, components over time and saving the factors to the library.">Principal components</button>
       <button role="tab" aria-selected="false" data-img="extracao" data-cap="Catalog grouped by theme, searchable by name, code, source or theme, with DI curve tenors of your choice.">Extraction</button>
+      <button role="tab" aria-selected="false" data-img="papers" data-cap="Papers from OpenAlex, Crossref and arXiv, searched by the concepts of your series, with a reader, author profiles and ready references. Economics news next door.">Papers</button>
+      <button role="tab" aria-selected="false" data-img="escrita" data-cap="The research text editor: styles, tables, a citation of the last paper or news item opened in the reader, and saving to Word .docx.">Writing</button>
     </div>
 
     <figure class="stage">
       <button class="frame" data-lightbox aria-label="Enlarge image">
-        <img class="js-stage-img" src="../assets/img/regressao.webp?v=2" alt="Moettá screen: Regression" width="1900" height="1055" loading="lazy">
+        <img class="js-stage-img" src="../assets/img/regressao.webp?v=5" alt="Moettá screen: Regression" width="1900" height="1055" loading="lazy">
       </button>
       <figcaption>
         <span class="js-stage-title">Regression</span>
@@ -255,40 +260,76 @@
   </div>
   <div class="cards">
     <article class="card">
-      <button class="card__img" data-lightbox data-src="../assets/img/correlacao.webp?v=2" aria-label="Enlarge"><img src="../assets/img/c-correlacao.webp?v=2" alt="Correlation matrix of six series" loading="lazy" width="1326" height="789"></button>
+      <button class="card__img" data-lightbox data-src="../assets/img/correlacao.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-correlacao.webp?v=5" alt="Correlation matrix of six series" loading="lazy" width="1108" height="830"></button>
       <p class="meta"><span class="tag">Visualization</span><span>Correlation</span></p>
       <h3>Pearson and Spearman, with the right warning</h3>
       <p>The reading reminds you that correlation in levels is not an economic relationship before stationarity has been checked.</p>
     </article>
     <article class="card">
-      <button class="card__img" data-lightbox data-src="../assets/img/regimes.webp?v=2" aria-label="Enlarge"><img src="../assets/img/c-regimes.webp?v=2" alt="Markov regimes in credit growth" loading="lazy" width="1312" height="763"></button>
+      <button class="card__img" data-lightbox data-src="../assets/img/regimes.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-regimes.webp?v=5" alt="Markov regimes in credit growth" loading="lazy" width="1094" height="790"></button>
       <p class="meta"><span class="tag">Estimation</span><span>Regimes</span></p>
       <h3>Credit cycles, dated by the model</h3>
       <p>Two regimes in the growth of outstanding credit, with the probabilities for each month.</p>
     </article>
     <article class="card">
-      <button class="card__img" data-lightbox data-src="../assets/img/analise-tecnica.webp?v=2" aria-label="Enlarge"><img src="../assets/img/c-tecnica.webp?v=2" alt="Technical analysis of the Ibovespa with MACD and RSI" loading="lazy" width="1316" height="818"></button>
+      <button class="card__img" data-lightbox data-src="../assets/img/analise-tecnica.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-tecnica.webp?v=5" alt="Technical analysis of the Ibovespa with MACD and RSI" loading="lazy" width="1096" height="850"></button>
       <p class="meta"><span class="tag">Visualization</span><span>Technical analysis</span></p>
       <h3>Ibovespa in monthly candles, with MACD and RSI</h3>
       <p>Indicators saved to the library and recomputed at every update.</p>
     </article>
     <article class="card">
-      <button class="card__img" data-lightbox data-src="../assets/img/triangulo.webp?v=2" aria-label="Enlarge"><img src="../assets/img/c-triangulo.webp?v=2" alt="Hayek triangle: output by use category, 01/2012 versus 12/2019" loading="lazy" width="1324" height="775"></button>
+      <button class="card__img" data-lightbox data-src="../assets/img/triangulo.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-triangulo.webp?v=5" alt="Hayek triangle: output by use category, 01/2012 versus 12/2019" loading="lazy" width="1108" height="830"></button>
       <p class="meta"><span class="tag">Cycles</span><span>Hayek triangle</span></p>
       <h3>The Hayek triangle, compared at two dates</h3>
       <p>From capital goods to non-durables, built from IBGE's output indices by use category.</p>
     </article>
     <article class="card">
-      <button class="card__img" data-lightbox data-src="../assets/img/leitura.webp?v=2" aria-label="Enlarge"><img src="../assets/img/c-leitura.webp?v=2" alt="Plain-language reading of a regression" loading="lazy" width="1317" height="610"></button>
+      <button class="card__img" data-lightbox data-src="../assets/img/leitura.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-leitura.webp?v=5" alt="Plain-language reading of a regression" loading="lazy" width="1086" height="705"></button>
       <p class="meta"><span class="tag">Estimation</span><span>Reading</span></p>
       <h3>A technical opinion next to every table</h3>
       <p>Coefficients, significance and sample limits, explained in Portuguese or English.</p>
     </article>
     <article class="card">
-      <button class="card__img" data-lightbox data-src="../assets/img/modelo-proprio.webp?v=2" aria-label="Enlarge"><img src="../assets/img/c-proprio.webp?v=2" alt="One-step-ahead forecast against the random walk" loading="lazy" width="1244" height="387"></button>
-      <p class="meta"><span class="tag">Estimation</span><span>Custom model</span></p>
+      <button class="card__img" data-lightbox data-src="../assets/img/modelo-python.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-proprio.webp?v=5" alt="Python code forecasting inflation one month ahead, charted against the random walk" loading="lazy" width="1240" height="835"></button>
+      <p class="meta"><span class="tag">Custom model</span><span>Python</span></p>
       <h3>Your model against the random walk</h3>
-      <p>Genuine out-of-sample forecasting, with lag() making sure nothing from the future enters the fit.</p>
+      <p>In Python, with the library ready: inflation forecast month by month, on an expanding window, against the random walk.</p>
+    </article>
+    <article class="card">
+      <button class="card__img" data-lightbox data-src="../assets/img/volatilidade.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-garch.webp?v=5" alt="Conditional volatility of the exchange rate by GJR-GARCH" loading="lazy" width="1077" height="810"></button>
+      <p class="meta"><span class="tag">Estimation</span><span>Volatility</span></p>
+      <h3>How long an FX shock lasts</h3>
+      <p>GARCH, GJR and EGARCH with normal or Student t errors: persistence, half-life and volatility forecasts.</p>
+    </article>
+    <article class="card">
+      <button class="card__img" data-lightbox data-src="../assets/img/var-estrutural.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-svar.webp?v=5" alt="Impulse responses of a Bayesian VAR identified by sign restrictions" loading="lazy" width="1085" height="825"></button>
+      <p class="meta"><span class="tag">Estimation</span><span>Structural VAR</span></p>
+      <h3>Shocks identified by signs</h3>
+      <p>Bayesian (Minnesota) VAR with recursive, long-run or sign-restriction identification, with a 16–84% band.</p>
+    </article>
+    <article class="card">
+      <button class="card__img" data-lightbox data-src="../assets/img/papers.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-papers.webp?v=5" alt="Search for papers on Markov-switching business cycles" loading="lazy" width="1118" height="745"></button>
+      <p class="meta"><span class="tag">Research</span><span>Papers</span></p>
+      <h3>The literature next to the data</h3>
+      <p>OpenAlex, Crossref and arXiv searched by the concepts of your series, with abstract, authors and ABNT or APA references.</p>
+    </article>
+    <article class="card">
+      <button class="card__img" data-lightbox data-src="../assets/img/modelo-proprio.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-formula.webp?v=5" alt="Phillips curve written in LaTeX, with how each term is read and the estimated coefficients" loading="lazy" width="1560" height="915"></button>
+      <p class="meta"><span class="tag">Custom model</span><span>Formula</span></p>
+      <h3>The equation written as on paper</h3>
+      <p>LaTeX with the app's functions: the app shows how it reads each term before estimating.</p>
+    </article>
+    <article class="card">
+      <button class="card__img" data-lightbox data-src="../assets/img/escrita.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-escrita.webp?v=5" alt="Draft of the working paper on the Writing screen" loading="lazy" width="1570" height="810"></button>
+      <p class="meta"><span class="tag">Research</span><span>Writing</span></p>
+      <h3>From result to text, in the same app</h3>
+      <p>Word styles, tables and citations of what you read in Papers and News, saved to .docx.</p>
+    </article>
+    <article class="card">
+      <button class="card__img" data-lightbox data-src="../assets/img/componentes.webp?v=5" aria-label="Enlarge"><img src="../assets/img/c-componentes.webp?v=5" alt="Variance explained by the principal components of twelve series" loading="lazy" width="1094" height="840"></button>
+      <p class="meta"><span class="tag">Estimation</span><span>Principal components</span></p>
+      <h3>Common factors of twelve series</h3>
+      <p>Explained variance, loadings and components over time, saved to the library as new series.</p>
     </article>
   </div>
 </section>
@@ -339,11 +380,13 @@
     <div class="spec__row"><span>Stationarity</span><p>ADF, KPSS, order of integration, ACF and PACF</p></div>
     <div class="spec__row"><span>Regression</span><p>OLS with HC3 and HAC errors, VIF, residual diagnostics</p></div>
     <div class="spec__row"><span>Cointegration</span><p>Engle-Granger, Johansen, VECM</p></div>
-    <div class="spec__row"><span>Systems</span><p>VAR with lag selection, impulse response, FEVD, Granger, stability</p></div>
+    <div class="spec__row"><span>Systems</span><p>Classical or Bayesian (Minnesota) VAR; shocks by Cholesky, long run (Blanchard-Quah) or sign restrictions; impulse response, FEVD, Granger, stability</p></div>
     <div class="spec__row"><span>Univariate</span><p>ARMA, ARIMA, SARIMA with automatic order suggestion</p></div>
+    <div class="spec__row"><span>Volatility</span><p>GARCH, GJR-GARCH and EGARCH with normal or t errors, news impact curve, persistence and forecasts</p></div>
     <div class="spec__row"><span>Dynamic</span><p>ARDL with short and long run, local projections, Markov regimes</p></div>
     <div class="spec__row"><span>Factors and selection</span><p>PCA, LASSO, Ridge, elastic net with time-series validation, stability selection</p></div>
     <div class="spec__row"><span>Events</span><p>Probit and Logit for the probability of user-defined events</p></div>
+    <div class="spec__row"><span>Custom model</span><p>LaTeX equation with OLS and HAC errors, ARDL or Markov regimes, and direct projection; or Python code over the library</p></div>
     <div class="spec__row"><span>Evaluation</span><p>RMSE, MAE, Theil's U, interval coverage, Diebold-Mariano</p></div>
     <div class="spec__row"><span>Cycles</span><p>Cycle phases, Markov regimes, Hayek triangle</p></div>
     <div class="spec__row"><span>Markets and technicals</span><p>DI curve by tenor, real rates, moving averages, MACD, RSI, Bollinger, ATR, ADX</p></div>
@@ -354,7 +397,7 @@
   <div class="wrap">
     <div class="rowhead">
       <h2 class="rowhead__title">Modules</h2>
-      <p class="rowhead__meta">Ten screens, in the order of a study</p>
+      <p class="rowhead__meta">Fourteen screens, in the order of a study</p>
     </div>
     <div class="modules">
       <div class="modules__col">
@@ -367,11 +410,13 @@
       <div class="modules__col">
         <p class="modules__label">Analysis</p>
         <div class="mod"><h3>Visualization</h3><p>Series, correlation, technical analysis, cycle phases and the Hayek triangle. Expectations plotted at their target date.</p></div>
-        <div class="mod"><h3>Estimation</h3><p>Diagnostics, regression, cointegration, VAR, VECM, ARIMA/SARIMA, principal components, variable selection, local projections, Granger, ARDL, Markov regimes and custom models.</p></div>
+        <div class="mod"><h3>Estimation</h3><p>Diagnostics, regression, cointegration, classical, Bayesian and structural VAR, VECM, ARIMA/SARIMA, volatility (GARCH), principal components, variable selection, local projections, Granger, ARDL and Markov regimes.</p></div>
         <div class="mod"><h3>Forecasting</h3><p>AR/ARIMA/SARIMA, regression, regularized, VAR/VECM, factors and Probit/Logit events, with out-of-sample comparison.</p></div>
+        <div class="mod"><h3>Custom model</h3><p>The equation written as on paper, in LaTeX with the app's functions, or in Python with the library and statsmodels; saved models keep their latest results.</p></div>
       </div>
       <div class="modules__col">
-        <p class="modules__label">System and help</p>
+        <p class="modules__label">Research, system and help</p>
+        <div class="mod"><h3>News, papers and writing</h3><p>Economics news feeds and web search (GDELT); papers from OpenAlex, Crossref and arXiv, with an in-app reader and ABNT or APA references; and a text editor that cites what you read and saves to .docx.</p></div>
         <div class="mod"><h3>Settings</h3><p>Presets, X-13, saved configurations, repository, database, assistant and appearance: ten themes, fonts and language.</p></div>
         <div class="mod"><h3>Verification</h3><p>Engine test suite with a code fingerprint and a record of the last approved check.</p></div>
         <div class="mod"><h3>Manual</h3><p>Ten searchable sections: sources, workflow, model guide, annotated interpretations, glossary and common pitfalls.</p></div>
@@ -435,7 +480,7 @@
   </div>
   <figure class="paper__fig">
     <button class="paper__sheet" data-lightbox aria-label="Enlarge the first page of the working paper">
-      <img src="../assets/img/paper.webp?v=2" alt="First page of the working paper: title, author, abstract, keywords and JEL classification" width="2250" height="1828" loading="lazy">
+      <img src="../assets/img/paper.webp?v=5" alt="First page of the working paper: title, author, abstract, keywords and JEL classification" width="2250" height="1828" loading="lazy">
     </button>
     <figcaption>First page of the preliminary draft, in Portuguese, work in progress.</figcaption>
   </figure>
@@ -509,6 +554,6 @@
   <img alt="">
 </div>
 
-<script src="../main.js?v=5" defer></script>
+<script src="../main.js?v=8" defer></script>
 </body>
 </html>
