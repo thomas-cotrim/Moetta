@@ -406,7 +406,9 @@ a[href=""] { display: none !important; }
 /* ---------- responsivo ---------- */
 @media (max-width: 1400px) { .nav__autor { display: none; } }
 @media (max-width: 1240px) {
-  .nav__left { visibility: hidden; }
+  .nav__inner { grid-template-columns: 1fr auto; }
+  .nav__left { display: none; }
+  .lockup--nav { justify-self: start; }
   .nav__toggle { display: inline-grid; }
 }
 @media (max-width: 1180px) {
