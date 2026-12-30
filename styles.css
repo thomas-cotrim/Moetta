@@ -375,6 +375,26 @@ a[href=""] { display: none !important; }
 .lightbox img { max-height: 92vh; width: auto; border-radius: 6px; box-shadow: 0 0 0 1px var(--rule-strong), 0 40px 80px -40px rgba(0, 0, 0, .4); }
 .lightbox__close { position: absolute; top: 16px; right: 24px; font-size: 34px; color: var(--ink-2); }
 
+/* ---------- baixar o Moettá Free ---------- */
+.pill--get { background: #14775F; border-color: #14775F; color: #fff; font-weight: 500; }
+.pill--get:hover { background: #0F6350; border-color: #0F6350; color: #fff; }
+.drawer__inner .drawer__get { color: #14775F; }
+.get {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 24px 32px;
+  margin-bottom: 40px; padding: 32px 36px; border-radius: 14px; background: var(--ink); color: #D6D5CE;
+}
+.get--after { margin: 20px 0 0; }
+.get__logo { width: 104px; height: 104px; border-radius: 50%; }
+.get h2 { color: #fff; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.05; letter-spacing: -.03em; margin-bottom: 10px; }
+.get__txt p:not(.get__tag) { font-size: 17px; line-height: 1.5; max-width: 56ch; }
+.get__tag { display: inline-block; margin-bottom: 12px; padding: 3px 12px; border-radius: 999px; background: #2EC4A6; color: #0B2A23; font-size: 13.5px; font-weight: 600; }
+.get__do { display: grid; justify-items: center; gap: 10px; }
+.get__btn { gap: 12px; height: 58px; padding: 0 26px; background: #fff; color: var(--ink); font-size: 17px; font-weight: 600; }
+.get__btn:hover { background: #DDF3EC; }
+.get__do small { font-size: 14px; color: #B5B4AC; }
+.get__note { grid-column: 1 / -1; padding-top: 18px; border-top: 1px solid #34342F; font-size: 14.5px; color: #B5B4AC; }
+.get :focus-visible { outline-color: #2EC4A6; }
+
 /* ---------- entrada suave ---------- */
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
 .reveal.is-in { opacity: 1; transform: none; }
@@ -384,6 +404,7 @@ a[href=""] { display: none !important; }
 }
 
 /* ---------- responsivo ---------- */
+@media (max-width: 1400px) { .nav__autor { display: none; } }
 @media (max-width: 1240px) {
   .nav__left { visibility: hidden; }
   .nav__toggle { display: inline-grid; }
@@ -398,6 +419,8 @@ a[href=""] { display: none !important; }
   .lead__col:first-child .story--rule { margin: 0; padding: 0; border: 0; }
   .lead__col:last-child { order: 3; }
   .statement, .ia { grid-template-columns: 1fr; gap: 40px; }
+  .get { grid-template-columns: auto minmax(0, 1fr); }
+  .get__do { grid-column: 1 / -1; justify-items: start; }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .spec { grid-template-columns: 1fr; }
   .audience__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; }
@@ -422,6 +445,11 @@ a[href=""] { display: none !important; }
   .pager > span { display: none; }
   .pager a { font-size: 19px; padding: 16px 18px; }
   .lead { padding-top: 24px; }
+  .get { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 26px 22px; }
+  .get__logo { display: none; }
+  .get__do { justify-items: stretch; text-align: center; }
+  .get__btn { height: auto; min-height: 58px; padding: 10px 14px; font-size: 16px; line-height: 1.25; white-space: normal; }
+  .get__btn svg { flex: none; }
   .lead__col:first-child, .lead__col:last-child { grid-template-columns: 1fr; gap: 0; }
   .lead__col:first-child .story--rule, .lead__col:last-child .story--rule { margin-top: 30px; padding-top: 28px; border-top: 1px solid var(--rule); }
   .figures { grid-template-columns: 1fr 1fr; }
