@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=8">
+  <link rel="stylesheet" href="../styles.css?v=9">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -40,8 +40,9 @@
       <div class="lang" role="group" aria-label="Idioma">
         <a href="../" hreflang="pt-BR">PT</a><a href="../en/" hreflang="en">EN</a><a href="./" hreflang="es" aria-current="true">ES</a>
       </div>
-      <a class="pill" href="#autor">Sobre el autor</a>
-      <a class="pill pill--dark" href="#contato">Contacto</a>
+      <a class="pill nav__autor" href="#autor">Sobre el autor</a>
+      <a class="pill" href="#contato">Contacto</a>
+      <a class="pill pill--get" href="https://apps.microsoft.com/detail/9P8N5JZSSJZ7?hl=es-es&amp;gl=ES&amp;ocid=pdpshare" target="_blank" rel="noopener">Descargar gratis</a>
       <button class="icon-btn nav__toggle" aria-label="Abrir menú" aria-expanded="false">
         <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
       </button>
@@ -49,6 +50,7 @@
   </div>
   <div class="drawer" hidden>
     <div class="wrap drawer__inner">
+      <a class="drawer__get" href="https://apps.microsoft.com/detail/9P8N5JZSSJZ7?hl=es-es&amp;gl=ES&amp;ocid=pdpshare" target="_blank" rel="noopener">Descargar Moettá Free</a>
       <a href="#inicio">Inicio</a><a href="#pesquisa">Investigación</a><a href="#software">Software</a><a href="#metodos">Métodos</a>
       <a href="#working-paper">Working paper</a><a href="#autor">Sobre el autor</a><a href="#contato">Contacto</a>
     </div>
@@ -61,6 +63,20 @@
 <div class="page is-active" id="inicio" data-title="Inicio">
 
 <section class="lead wrap">
+  <aside class="get" aria-label="Descargar Moettá Free">
+    <img class="get__logo" src="../assets/marca/moetta-512.png" alt="" width="104" height="104">
+    <div class="get__txt">
+      <p class="get__tag">Versión gratuita</p>
+      <h2>Descarga Moettá Free</h2>
+      <p>Extrae, visualiza y analiza 97 series económicas brasileñas en tu computadora, con gráficos, correlación, regresión y pronóstico. Sin programar.</p>
+    </div>
+    <div class="get__do">
+      <a class="btn get__btn" href="https://apps.microsoft.com/detail/9P8N5JZSSJZ7?hl=es-es&amp;gl=ES&amp;ocid=pdpshare" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M1 1h7.5v7.5H1zM9.5 1H17v7.5H9.5zM1 9.5h7.5V17H1zM9.5 9.5H17V17H9.5z"/></svg>Descargar gratis en Microsoft Store</a>
+      <small>Windows 10 u 11 · portugués e inglés</small>
+    </div>
+    <p class="get__note">Free es la versión gratuita y limitada de Moettá. Las pantallas y los métodos de este sitio son de la versión completa; en Free, sus funciones exclusivas aparecen atenuadas.</p>
+  </aside>
+
   <div class="rowhead">
     <h2 class="rowhead__title">Proyecto de investigación</h2>
     <p class="rowhead__meta">En desarrollo · noviembre de 2026</p>
@@ -363,6 +379,19 @@
         <p>Añade el modo Desarrollar, en el que el asistente propone nuevas pantallas y métodos como cambios verificados.</p>
       </article>
     </div>
+    <aside class="get get--after" aria-label="Descargar Moettá Free">
+    <img class="get__logo" src="../assets/marca/moetta-512.png" alt="" width="104" height="104">
+    <div class="get__txt">
+      <p class="get__tag">Versión gratuita</p>
+      <h2>Descarga Moettá Free</h2>
+      <p>Extrae, visualiza y analiza 97 series económicas brasileñas en tu computadora, con gráficos, correlación, regresión y pronóstico. Sin programar.</p>
+    </div>
+    <div class="get__do">
+      <a class="btn get__btn" href="https://apps.microsoft.com/detail/9P8N5JZSSJZ7?hl=es-es&amp;gl=ES&amp;ocid=pdpshare" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M1 1h7.5v7.5H1zM9.5 1H17v7.5H9.5zM1 9.5h7.5V17H1zM9.5 9.5H17V17H9.5z"/></svg>Descargar gratis en Microsoft Store</a>
+      <small>Windows 10 u 11 · portugués e inglés</small>
+    </div>
+    <p class="get__note">Free es la versión gratuita y limitada de Moettá. Las pantallas y los métodos de este sitio son de la versión completa; en Free, sus funciones exclusivas aparecen atenuadas.</p>
+  </aside>
   </div>
 </section>
 
@@ -543,7 +572,7 @@
       <p class="footer__note">Laboratorio cuantitativo para macroeconomía y mercado financiero. Proyecto de Thomas Cotrim Teixeira.</p>
     </div>
     <div><p class="footer__h">Investigación</p><a href="#pesquisa">Potencial de investigación</a><a href="#working-paper">Working paper</a><a href="#metodos">Métodos</a></div>
-    <div><p class="footer__h">Software</p><a href="#funcionalidades">Funcionalidades</a><a href="#modulos">Módulos</a><a href="#edicoes">Ediciones</a></div>
+    <div><p class="footer__h">Software</p><a href="https://apps.microsoft.com/detail/9P8N5JZSSJZ7?hl=es-es&amp;gl=ES&amp;ocid=pdpshare" target="_blank" rel="noopener">Descargar Moettá Free</a><a href="#funcionalidades">Funcionalidades</a><a href="#modulos">Módulos</a><a href="#edicoes">Ediciones</a></div>
     <div><p class="footer__h">Autor</p><a href="#autor">Sobre</a><a href="https://www.linkedin.com/in/thomas-cotrim-06a550ab/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/thomasct123" target="_blank" rel="noopener">GitHub</a><a href="mailto:thomascotrim99@gmail.com">Correo</a></div>
   </div>
   <div class="wrap footer__base"><span>© 2026 Thomas Cotrim Teixeira</span><span>Proyecto independiente · en desarrollo</span></div>
